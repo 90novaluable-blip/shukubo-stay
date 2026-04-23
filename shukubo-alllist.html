@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Shukubo Stay — All 30 Temple Lodgings of Japan</title>
+<meta name="description" content="A curated directory of 30 temple stays across Japan — from Koyasan and Eiheiji to Miyajima and Takao-san. Editorial profiles, direct booking links.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Shukubo Stay — All 30 Temple Lodgings of Japan">
+<meta property="og:description" content="A curated directory of Japan's most refined temple stays.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<link rel="canonical" href="https://spiritualaway.jp/shukubo-stay/">
+<link rel="alternate" hreflang="en" href="https://spiritualaway.jp/shukubo-stay/">
+<link rel="alternate" hreflang="ja" href="https://spiritualaway.jp/shukubo-stay/ja/">
+<link rel="alternate" hreflang="x-default" href="https://spiritualaway.jp/shukubo-stay/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500&family=Yuji+Boku&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #d9c9a3; --surface: #e4d5b4; --surface-deep: #cfbe95;
+  --text: #2c2420; --muted: #7a6e5a; --ink: #1a1612;
+  --shu: #c0392b; --shu-dark: #8b1a1a; --stone: #c4b48e; --gold: #a8893d;
+  --link-bg: #cfc0a0; --washi-fiber: rgba(140,120,80,0.08);
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Cormorant Garamond', 'Noto Serif JP', Georgia, serif;
+  background: var(--bg); color: var(--text); line-height: 1.75;
+  -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent;
+  max-width: 430px; margin: 0 auto; min-height: 100vh;
+  padding-bottom: env(safe-area-inset-bottom); font-weight: 400;
+}
+body::before {
+  content: ''; position: fixed; top:0; left:0; right:0; bottom:0;
+  background:
+    repeating-linear-gradient(2deg, transparent, transparent 3px, var(--washi-fiber) 3px, var(--washi-fiber) 4px),
+    repeating-linear-gradient(88deg, transparent, transparent 5px, rgba(140,125,100,0.04) 5px, rgba(140,125,100,0.04) 6px),
+    radial-gradient(ellipse 120px 80px at 20% 30%, rgba(180,155,100,0.12), transparent),
+    radial-gradient(ellipse 100px 140px at 75% 60%, rgba(170,145,90,0.10), transparent);
+  pointer-events: none; z-index: 0;
+}
+.nav-bar { position: sticky; top: 0; z-index: 10; height: 52px; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; background: rgba(217,201,163,0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--stone); }
+.nav-bar .brand { font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 4px; color: var(--ink); font-weight: 500; text-transform: uppercase; }
+.nav-bar .lang { font-size: 10px; letter-spacing: 2px; color: var(--muted); text-decoration: none; }
+.hero { position: relative; z-index: 1; padding: 72px 28px 60px; text-align: center; }
+.hero .kanji { font-family: 'Yuji Boku', 'Noto Serif JP', serif; font-size: 56px; color: var(--shu-dark); letter-spacing: 10px; line-height: 1; margin-bottom: 28px; opacity: 0.9; }
+.hero .h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 38px; line-height: 1.15; letter-spacing: 1px; color: var(--ink); margin-bottom: 14px; }
+.hero .h1 em { font-style: italic; color: var(--shu-dark); font-weight: 400; }
+.hero .sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 15px; letter-spacing: 1px; color: var(--muted); margin-bottom: 28px; line-height: 1.6; }
+.hero .count { font-family: 'Cormorant Garamond', serif; font-size: 13px; letter-spacing: 4px; color: var(--shu); font-style: italic; margin-bottom: 24px; }
+.hero .dot { display: block; width: 5px; height: 5px; border-radius: 50%; background: var(--shu); margin: 0 auto; }
+.mission { position: relative; z-index: 1; background: #faf8f4; padding: 24px 28px; text-align: center; border-top: 1px solid var(--stone); border-bottom: 1px solid var(--stone); }
+.mission .ja { font-family: 'Noto Serif JP', serif; font-size: 13px; color: var(--shu-dark); letter-spacing: 4px; margin-bottom: 6px; font-weight: 400; }
+.mission .en { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 13px; color: var(--shu-dark); letter-spacing: 1.5px; }
+
+.filter-bar { position: relative; z-index: 1; padding: 20px 28px; background: var(--bg); border-bottom: 1px solid var(--stone); display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.filter-bar::-webkit-scrollbar { display: none; }
+.filter-chip { flex-shrink: 0; background: var(--link-bg); color: var(--ink); border: 1px solid var(--stone); border-radius: 20px; padding: 6px 14px; font-family: 'Cormorant Garamond', serif; font-size: 11px; letter-spacing: 1.5px; cursor: pointer; transition: all 0.2s; text-transform: uppercase; }
+.filter-chip.active { background: var(--shu-dark); color: #faf3e0; border-color: var(--shu-dark); }
+
+.region-section { position: relative; z-index: 1; padding: 48px 28px 16px; border-bottom: 1px solid var(--stone); }
+.region-section:last-of-type { border-bottom: none; }
+.region-header { margin-bottom: 28px; text-align: center; }
+.region-name { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 24px; letter-spacing: 1px; color: var(--ink); margin-bottom: 4px; }
+.region-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.region-count { font-family: 'Cormorant Garamond', serif; font-size: 10px; letter-spacing: 3px; color: var(--shu); text-transform: uppercase; }
+
+.shukubo-list { display: flex; flex-direction: column; gap: 18px; }
+.shukubo-card { background: var(--surface); border: 1px solid var(--stone); border-radius: 4px; padding: 20px 18px; box-shadow: 0 1px 4px rgba(0,0,0,0.04); }
+.shukubo-card .region { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 10px; letter-spacing: 3px; color: var(--muted); margin-bottom: 8px; }
+.shukubo-card h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 20px; color: var(--ink); letter-spacing: 0.5px; margin-bottom: 4px; }
+.shukubo-card .name-ja { font-family: 'Noto Serif JP', serif; font-size: 10px; letter-spacing: 3px; color: var(--muted); margin-bottom: 12px; font-weight: 400; }
+.shukubo-card .blurb { font-size: 13px; line-height: 1.75; color: #3a2f26; margin-bottom: 12px; }
+.shukubo-card .meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; font-size: 9px; letter-spacing: 1.5px; color: var(--muted); }
+.shukubo-card .meta span { background: var(--link-bg); padding: 3px 8px; border-radius: 1px; }
+.shukubo-card .price { font-family: 'Cormorant Garamond', serif; font-size: 12px; color: var(--shu-dark); font-style: italic; margin-bottom: 12px; letter-spacing: 0.5px; }
+.shukubo-card .price strong { font-weight: 500; font-style: normal; }
+.cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 4px; }
+.cta-btn { display: flex; align-items: center; justify-content: center; padding: 10px 8px; background: var(--ink); color: #faf3e0; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; border-radius: 1px; font-weight: 500; }
+.cta-btn.secondary { background: var(--shu-dark); }
+.cta-btn.detail { grid-column: 1 / -1; background: var(--surface-deep); color: var(--ink); font-size: 10px; margin-top: 2px; }
+
+footer { position: relative; z-index: 1; text-align: center; padding: 56px 28px 16px; }
+footer .mark { font-family: 'Yuji Boku', serif; font-size: 22px; color: var(--shu-dark); letter-spacing: 8px; margin-bottom: 14px; }
+footer .brand { font-family: 'Cormorant Garamond', serif; font-size: 13px; color: var(--ink); letter-spacing: 4px; margin-bottom: 6px; }
+footer .tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 11px; color: var(--muted); letter-spacing: 1px; }
+
+.legal-footer { position: relative; z-index: 1; padding: 24px 28px 72px; text-align: center; opacity: 0.55; }
+.legal-copy { font-size: 9px; color: var(--muted); letter-spacing: 1px; line-height: 1.9; font-family: -apple-system, 'Helvetica Neue', sans-serif; }
+.legal-copy a { color: var(--muted); text-decoration: underline; }
+.legal-divider { display: inline-block; width: 1px; height: 8px; background: var(--stone); margin: 0 6px; vertical-align: middle; opacity: 0.5; }
+
+.region-section { opacity: 0; transform: translateY(16px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.region-section.visible { opacity: 1; transform: translateY(0); }
+.region-section.hidden { display: none; }
+</style>
+</head>
+<body>
+
+<nav class="nav-bar">
+  <span class="brand">Shukubo Stay</span>
+  <a href="/shukubo-stay/ja/" class="lang">日本語</a>
+</nav>
+
+<header class="hero">
+  <div class="kanji">宿坊</div>
+  <h1 class="h1">All <em>30 temple stays</em><br>of Japan.</h1>
+  <p class="sub">A curated directory across 11 sacred regions —<br>from Koyasan to Miyajima, Eiheiji to Takao-san.</p>
+  <div class="count">30 shukubo · 11 regions</div>
+  <span class="dot"></span>
+</header>
+
+<div class="mission">
+  <div class="ja">宿坊に泊まる、静寂を味わう。</div>
+  <div class="en">Where sleep becomes ritual, and a meal becomes meditation.</div>
+</div>
+
+<div class="filter-bar" id="filter-bar">
+  <button class="filter-chip active" data-filter="all">All</button>
+  <button class="filter-chip" data-filter="koyasan">Koyasan</button>
+  <button class="filter-chip" data-filter="eiheiji">Eiheiji</button>
+  <button class="filter-chip" data-filter="hieizan">Hieizan</button>
+  <button class="filter-chip" data-filter="minobu">Minobu</button>
+  <button class="filter-chip" data-filter="narita">Narita</button>
+  <button class="filter-chip" data-filter="zenkoji">Zenkoji</button>
+  <button class="filter-chip" data-filter="dewa">Dewa</button>
+  <button class="filter-chip" data-filter="miyajima">Miyajima</button>
+  <button class="filter-chip" data-filter="kyoto">Kyoto</button>
+  <button class="filter-chip" data-filter="otsu">Otsu</button>
+  <button class="filter-chip" data-filter="tokyo">Tokyo</button>
+</div>
+
+<section class="region-section" data-region="koyasan">
+  <div class="region-header">
+    <h2 class="region-name">高野山 · Koyasan</h2>
+    <div class="region-sub">The mountain of Shingon Buddhism</div>
+    <div class="region-count">20 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Founded 1190</div>
+        <h3>Ekoin</h3>
+        <div class="name-ja">恵光院 ／ えこういん</div>
+        <p class="blurb">The most celebrated Koyasan shukubo. Morning fire ceremony and candlelit cemetery walks.</p>
+        <div class="meta"><span>Goma</span><span>Cemetery walk</span><span>English</span></div>
+        <div class="price">From <strong>¥22,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/ekouin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/ekoin-temple/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="ekoin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Kamakura Era</div>
+        <h3>Fukuchi-in</h3>
+        <div class="name-ja">福智院 ／ ふくちいん</div>
+        <p class="blurb">The one temple on Mount Koya where the night ends in hot spring water drawn from deep beneath the cedar forest.</p>
+        <div class="meta"><span>Onsen</span><span>Family Bath</span><span>Shojin Ryori</span></div>
+        <div class="price">From <strong>¥19,800</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/fukuchiin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/fukuchiin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="fukuchi-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Ichijoin</h3>
+        <div class="name-ja">一乗院 ／ いちじょういん</div>
+        <p class="blurb">A temple where every dish arrives at the appointed minute, carried in silence across tatami that is older than the United States.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥23,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/ichijouin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/ichijoin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="ichijoin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Soji-in</h3>
+        <div class="name-ja">総持院 ／ そうじいん</div>
+        <p class="blurb">A temple whose front garden is a mirror — and whose reception hall was painted, one panel at a time, by a single artist in 1923.</p>
+        <div class="meta"><span>Family Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥18,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/soujiin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/soji-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="soji-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Saizen-in</h3>
+        <div class="name-ja">西禅院 ／ さいぜんいん</div>
+        <p class="blurb">A quiet temple whose garden has been a writer's destination for a century — and whose silence, by the second evening, begins to feel like a collaborator.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥17,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/saizenin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/saizen-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="saizen-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Founded 1211</div>
+        <h3>Kongo-sanmai-in</h3>
+        <div class="name-ja">金剛三昧院 ／ こんごうさんまいいん</div>
+        <p class="blurb">A temple whose pagoda — a National Treasure since 1899 — has been watched from the same garden path by every guest of this shukubo for eight centuries.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥18,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/kongo-sanmai-in.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/kongo-sanmai-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="kongo-sanmai-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Sengoku Era</div>
+        <h3>Rengejoin</h3>
+        <div class="name-ja">蓮華定院 ／ れんげじょういん</div>
+        <p class="blurb">A temple whose walls still display the six-coin crest of the Sanada — the most romantically remembered warrior family of Japan's civil war era.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥16,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/rengejoin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/rengejoin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="rengejoin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Henjoson-in</h3>
+        <div class="name-ja">遍照尊院 ／ へんじょうそんいん</div>
+        <p class="blurb">A temple whose garden opens toward the wide, unbuilt sky of Mount Koya — and whose autumn nights, on occasion, reveal the Milky Way itself.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥17,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/henjosonin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/henjoson-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="henjoson-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Muryokoin</h3>
+        <div class="name-ja">無量光院 ／ むりょうこういん</div>
+        <p class="blurb">A temple whose morning begins with the meditation on a single syllable — <em>A</em> — the letter that, in Shingon, contains every sound the human voice can m...</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Ajikan</span></div>
+        <div class="price">From <strong>¥15,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/muryokoin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/muryokoin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="muryokoin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Sekishoin</h3>
+        <div class="name-ja">赤松院 ／ せきしょういん</div>
+        <p class="blurb">A temple that feels not like a hotel but like a small village — buildings and gardens connected by corridors long enough to lose one's way in, gently.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥16,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/sekishoin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/sekishoin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="sekishoin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Shojoshin-in</h3>
+        <div class="name-ja">清浄心院 ／ しょうじょうしんいん</div>
+        <p class="blurb">A temple that stands at the approach to Okunoin — the cemetery where, by tradition, the founder of Koyasan meditates still.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥17,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/shojoshinin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/shojoshin-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="shojoshin-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Fugenin</h3>
+        <div class="name-ja">普賢院 ／ ふげんいん</div>
+        <p class="blurb">A temple so close to the village centre that every important hall of Koyasan is a measured, quiet walk away.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥15,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/fugenin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/fugenin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="fugenin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Eun-in</h3>
+        <div class="name-ja">恵運院 ／ えうんいん</div>
+        <p class="blurb">A temple that chooses, deliberately, to be quieter than its neighbours — and which keeps its doors open to travelers who know why they came.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥13,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/eun-in.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/eun-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="eun-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Hokiin</h3>
+        <div class="name-ja">宝亀院 ／ ほうきいん</div>
+        <p class="blurb">A temple whose sacred well is, by tradition, the source of the water that purifies the robes offered annually to Kukai.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥14,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/hokiin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/hokiin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="hokiin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Daien-in</h3>
+        <div class="name-ja">大圓院 ／ だいえんいん</div>
+        <p class="blurb">A temple whose inner garden stretches farther than the first glance suggests — rewarding the traveler who is willing to keep looking.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥16,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/daienin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/daien-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="daien-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Joufukuin</h3>
+        <div class="name-ja">成福院 ／ じょうふくいん</div>
+        <p class="blurb">A temple whose greeting, when you arrive tired from the cable car, feels warmer than the tea the monk will pour two minutes later.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥14,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/joufukuin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/joufukuin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="joufukuin.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Sainan-in</h3>
+        <div class="name-ja">西南院 ／ さいなんいん</div>
+        <p class="blurb">A temple whose two gardens, seen back to back, teach the same lesson in two grammars: that emptiness is not absence but design.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥16,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/sainan-in.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/sainan-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="sainan-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Yochi-in</h3>
+        <div class="name-ja">桜池院 ／ ようちいん</div>
+        <p class="blurb">A temple named for its small pond — which, every late April, holds the village's cherry blossoms twice over, for a week.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥15,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/yochi-in.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/yochi-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="yochi-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Heian Era</div>
+        <h3>Jimyo-in</h3>
+        <div class="name-ja">持明院 ／ じみょういん</div>
+        <p class="blurb">A temple whose storehouse holds a portrait of Kukai — and whose reception hall, on certain days, allows the image to be viewed.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥14,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/jimyo-in.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/jimyo-in/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="jimyo-in.html">Read the full profile →</a>
+        </div>
+      </article>
+
+      <article class="shukubo-card">
+        <div class="region">Koyasan · Wakayama · Edo Era</div>
+        <h3>Tentokuin</h3>
+        <div class="name-ja">天徳院 ／ てんとくいん</div>
+        <p class="blurb">A temple whose corridors smell, even now, of the camphor used to preserve documents from the Edo archives.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥14,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/tentokuin.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/tentokuin/hotel/wakayama-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="tentokuin.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="eiheiji">
+  <div class="region-header">
+    <h2 class="region-name">永平寺 · Eiheiji</h2>
+    <div class="region-sub">The head temple of Soto Zen</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Eiheiji · Fukui · Opened 2019</div>
+        <h3>Hakujukan</h3>
+        <div class="name-ja">柏樹関 ／ はくじゅかん</div>
+        <p class="blurb">The one lodging that opens its doors at the threshold of Eiheiji — the eight-hundred-year-old monastery of Soto Zen — and invites the traveler to take part, ...</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Zazen</span></div>
+        <div class="price">From <strong>¥28,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/hakujukan.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/hakujukan/hotel/fukui-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="hakujukan.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="hieizan">
+  <div class="region-header">
+    <h2 class="region-name">比叡山 · Hieizan</h2>
+    <div class="region-sub">The Tendai monastery above Kyoto</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Hieizan · Shiga · UNESCO World Heritage</div>
+        <h3>Enryakuji Kaikan</h3>
+        <div class="name-ja">延暦寺会館 ／ えんりゃくじかいかん</div>
+        <p class="blurb">The one lodging inside the UNESCO grounds of Enryakuji — a mountain monastery whose morning service begins while Kyoto is still asleep, far below.</p>
+        <div class="meta"><span>Cypress Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥15,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/enryakujikaikan.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/enryakuji-kaikan/hotel/shiga-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="enryakuji-kaikan.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="minobu">
+  <div class="region-header">
+    <h2 class="region-name">身延山 · Minobu-san</h2>
+    <div class="region-sub">The spiritual home of Nichiren Buddhism</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Minobu-san · Yamanashi · Muromachi Era</div>
+        <h3>Kakurinbo</h3>
+        <div class="name-ja">覚林坊 ／ かくりんぼう</div>
+        <p class="blurb">A temple whose kitchen makes yuba at dawn — the soft skin of soy milk, peeled one sheet at a time, and served by evening.</p>
+        <div class="meta"><span>Family Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥18,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/hotel/jp/kakurinbo.html" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/kakurinbo/hotel/yamanashi-jp.html" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="kakurinbo.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="narita">
+  <div class="region-header">
+    <h2 class="region-name">成田 · Narita</h2>
+    <div class="region-sub">Gateway temple near Tokyo's airport</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Narita · Chiba · Founded 940</div>
+        <h3>Naritasan Shinshoji</h3>
+        <div class="name-ja">成田山新勝寺 ／ なりたさんしんしょうじ</div>
+        <p class="blurb">A thousand-year-old temple a short taxi ride from Narita Airport — a stop on countless pilgrimages, and, for a rising number of modern travelers, the first q...</p>
+        <div class="meta"><span>Bath</span><span>Shojin Ryori</span><span>Goma Fire</span></div>
+        <div class="price">From <strong>¥14,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/searchresults.html?ss=Naritasan+Shinshoji" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/search?city=Narita" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="naritasan-shinshoji.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="zenkoji">
+  <div class="region-header">
+    <h2 class="region-name">善光寺 · Zenkoji</h2>
+    <div class="region-sub">The non-sectarian pilgrimage of Nagano</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Zenkoji · Nagano · Edo Era</div>
+        <h3>Kyoubonobou</h3>
+        <div class="name-ja">兄部坊 ／ きょうぶのぼう</div>
+        <p class="blurb">A temple on the cedar approach to Zenkoji — the sanctuary that, by old custom, every Japanese soul was expected to visit at least once in a lifetime.</p>
+        <div class="meta"><span>Bath</span><span>Shojin Ryori</span><span>Morning Service</span></div>
+        <div class="price">From <strong>¥13,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/searchresults.html?ss=Zenkoji+Nagano" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/search?city=Nagano" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="kyoubonobou.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="dewa">
+  <div class="region-header">
+    <h2 class="region-name">出羽三山 · Dewa Sanzan</h2>
+    <div class="region-sub">The mountains of Shugendo asceticism</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Haguro-san · Yamagata · Dewa Sanzan</div>
+        <h3>Haguro Saikan</h3>
+        <div class="name-ja">羽黒山斎館 ／ はぐろさんさいかん</div>
+        <p class="blurb">A lodging on a sacred mountain where pilgrims have climbed, for more than a millennium, in search of rebirth, and where a meal of mountain vegetables remains...</p>
+        <div class="meta"><span>Bath</span><span>Shojin Ryori</span><span>Sacred Mountain</span></div>
+        <div class="price">From <strong>¥12,500</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/searchresults.html?ss=Haguro+Saikan" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/search?city=Tsuruoka" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="haguro-saikan.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="miyajima">
+  <div class="region-header">
+    <h2 class="region-name">宮島 · Miyajima</h2>
+    <div class="region-sub">The sacred island of the Seto Inland Sea</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Miyajima · Hiroshima · Founded 806</div>
+        <h3>Daisho-in</h3>
+        <div class="name-ja">大聖院 ／ だいしょういん</div>
+        <p class="blurb">A temple on an island considered itself a goddess — and whose halls, climbing the lower slopes of Mount Misen, have received pilgrims since 806.</p>
+        <div class="meta"><span>Bath</span><span>Shojin Ryori</span><span>Itsukushima</span></div>
+        <div class="price">From <strong>¥16,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/searchresults.html?ss=Miyajima" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/search?city=Hatsukaichi" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="daisho-in.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="kyoto">
+  <div class="region-header">
+    <h2 class="region-name">京都 · Kyoto</h2>
+    <div class="region-sub">Inside the UNESCO temple of Ninna-ji</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Ninna-ji · Kyoto · UNESCO World Heritage</div>
+        <h3>Omuro Kaikan</h3>
+        <div class="name-ja">御室会館 ／ おむろかいかん</div>
+        <p class="blurb">A lodging inside the gates of Ninna-ji — a Kyoto temple founded by an emperor in 888, and a UNESCO World Heritage site.</p>
+        <div class="meta"><span>Bath</span><span>Shojin Ryori</span><span>UNESCO</span></div>
+        <div class="price">From <strong>¥11,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/searchresults.html?ss=Omuro+Kaikan+Ninnaji" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/search?city=Kyoto" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="omuro-kaikan.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="otsu">
+  <div class="region-header">
+    <h2 class="region-name">大津 · Otsu</h2>
+    <div class="region-sub">Beside Lake Biwa</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Otsu · Shiga · Founded 7th Century</div>
+        <h3>Mii-dera</h3>
+        <div class="name-ja">三井寺 ／ みいでら</div>
+        <p class="blurb">A temple older than the city of Kyoto — and whose bell, struck each evening, is counted among the three most famous sounds of Japan.</p>
+        <div class="meta"><span>Shojin Ryori</span><span>Evening Bell</span><span>Lake View</span></div>
+        <div class="price">From <strong>¥18,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/searchresults.html?ss=Otsu+Shiga" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/search?city=Otsu" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="miidera.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="region-section" data-region="tokyo">
+  <div class="region-header">
+    <h2 class="region-name">高尾山 · Takao-san</h2>
+    <div class="region-sub">Tokyo's own sacred mountain</div>
+    <div class="region-count">1 shukubo</div>
+  </div>
+  <div class="shukubo-list">
+      <article class="shukubo-card">
+        <div class="region">Takao-san · Tokyo · Founded 744</div>
+        <h3>Takaosan Yakuoin</h3>
+        <div class="name-ja">高尾山薬王院 ／ たかおさんやくおういん</div>
+        <p class="blurb">A mountain temple within Tokyo itself — reached by a cable car through cedar, inhabited since 744, and still receiving pilgrims who take the shojin dinner be...</p>
+        <div class="meta"><span>Shojin Ryori</span><span>Cable Car</span><span>Cedar Forest</span></div>
+        <div class="price">From <strong>¥14,000</strong> per person, two meals included.</div>
+        <div class="cta-row">
+          <a class="cta-btn" href="https://www.booking.com/searchresults.html?ss=Takaosan" target="_blank" rel="sponsored nofollow noopener">Booking.com</a>
+          <a class="cta-btn secondary" href="https://www.agoda.com/search?city=Hachioji" target="_blank" rel="sponsored nofollow noopener">Agoda</a>
+          <a class="cta-btn detail" href="takaosan-yakuoin.html">Read the full profile →</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<footer>
+  <div class="mark">宿坊</div>
+  <div class="brand">SHUKUBO STAY</div>
+  <div class="tagline">A quieter way to arrive in Japan.</div>
+</footer>
+
+<div class="legal-footer">
+  <div class="legal-copy">
+    © 2026 Spiritual Away · shukubo-stay
+    <span class="legal-divider"></span>
+    <a href="/privacy/">Privacy</a>
+    <span class="legal-divider"></span>
+    <a href="/terms/">Terms</a>
+    <span class="legal-divider"></span>
+    <a href="/contact/">Contact</a>
+    <br>
+    As an affiliate partner of Booking.com and Agoda, we may earn a commission on bookings made through links on this page, at no additional cost to you. Editorial selection is independent.
+  </div>
+</div>
+
+<script>
+// Region filter
+const chips = document.querySelectorAll('.filter-chip');
+const sections = document.querySelectorAll('.region-section');
+chips.forEach(c => c.addEventListener('click', () => {
+  chips.forEach(x => x.classList.remove('active'));
+  c.classList.add('active');
+  const f = c.dataset.filter;
+  sections.forEach(s => {
+    if (f === 'all' || s.dataset.region === f) {
+      s.classList.remove('hidden');
+    } else {
+      s.classList.add('hidden');
+    }
+  });
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}));
+
+// Reveal animation
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.05, rootMargin: '0px 0px -30px 0px' });
+sections.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
